@@ -1,0 +1,681 @@
+{
+ "name": "demo-district",
+ "inlet": {
+  "id": "INLET",
+  "x": -180.0,
+  "y": 300.0,
+  "head": 75.0
+ },
+ "junctions": [
+  {
+   "id": "J1",
+   "x": 0.0,
+   "y": 0.0,
+   "elevation": 12.9,
+   "demand_lps": 0.35
+  },
+  {
+   "id": "J2",
+   "x": 150.0,
+   "y": 0.0,
+   "elevation": 14.0,
+   "demand_lps": 0.18
+  },
+  {
+   "id": "J3",
+   "x": 300.0,
+   "y": 0.0,
+   "elevation": 14.2,
+   "demand_lps": 0.3
+  },
+  {
+   "id": "J4",
+   "x": 450.0,
+   "y": 0.0,
+   "elevation": 15.6,
+   "demand_lps": 0.22
+  },
+  {
+   "id": "J5",
+   "x": 600.0,
+   "y": 0.0,
+   "elevation": 16.7,
+   "demand_lps": 0.37
+  },
+  {
+   "id": "J6",
+   "x": 750.0,
+   "y": 0.0,
+   "elevation": 17.8,
+   "demand_lps": 0.34
+  },
+  {
+   "id": "J7",
+   "x": 0.0,
+   "y": 150.0,
+   "elevation": 14.9,
+   "demand_lps": 0.47
+  },
+  {
+   "id": "J8",
+   "x": 150.0,
+   "y": 150.0,
+   "elevation": 17.0,
+   "demand_lps": 0.3
+  },
+  {
+   "id": "J9",
+   "x": 300.0,
+   "y": 150.0,
+   "elevation": 17.9,
+   "demand_lps": 0.52
+  },
+  {
+   "id": "J10",
+   "x": 450.0,
+   "y": 150.0,
+   "elevation": 17.4,
+   "demand_lps": 0.39
+  },
+  {
+   "id": "J11",
+   "x": 600.0,
+   "y": 150.0,
+   "elevation": 19.4,
+   "demand_lps": 0.53
+  },
+  {
+   "id": "J12",
+   "x": 750.0,
+   "y": 150.0,
+   "elevation": 20.3,
+   "demand_lps": 0.2
+  },
+  {
+   "id": "J13",
+   "x": 0.0,
+   "y": 300.0,
+   "elevation": 18.0,
+   "demand_lps": 0.35
+  },
+  {
+   "id": "J14",
+   "x": 150.0,
+   "y": 300.0,
+   "elevation": 19.0,
+   "demand_lps": 0.53
+  },
+  {
+   "id": "J15",
+   "x": 300.0,
+   "y": 300.0,
+   "elevation": 19.7,
+   "demand_lps": 0.24
+  },
+  {
+   "id": "J16",
+   "x": 450.0,
+   "y": 300.0,
+   "elevation": 21.0,
+   "demand_lps": 0.41
+  },
+  {
+   "id": "J17",
+   "x": 600.0,
+   "y": 300.0,
+   "elevation": 22.9,
+   "demand_lps": 0.38
+  },
+  {
+   "id": "J18",
+   "x": 750.0,
+   "y": 300.0,
+   "elevation": 22.5,
+   "demand_lps": 0.52
+  },
+  {
+   "id": "J19",
+   "x": 0.0,
+   "y": 450.0,
+   "elevation": 21.0,
+   "demand_lps": 0.42
+  },
+  {
+   "id": "J20",
+   "x": 150.0,
+   "y": 450.0,
+   "elevation": 22.0,
+   "demand_lps": 0.24
+  },
+  {
+   "id": "J21",
+   "x": 300.0,
+   "y": 450.0,
+   "elevation": 23.4,
+   "demand_lps": 0.46
+  },
+  {
+   "id": "J22",
+   "x": 450.0,
+   "y": 450.0,
+   "elevation": 23.4,
+   "demand_lps": 0.33
+  },
+  {
+   "id": "J23",
+   "x": 600.0,
+   "y": 450.0,
+   "elevation": 24.7,
+   "demand_lps": 0.22
+  },
+  {
+   "id": "J24",
+   "x": 750.0,
+   "y": 450.0,
+   "elevation": 25.4,
+   "demand_lps": 0.54
+  },
+  {
+   "id": "J25",
+   "x": 0.0,
+   "y": 600.0,
+   "elevation": 24.8,
+   "demand_lps": 0.3
+  },
+  {
+   "id": "J26",
+   "x": 150.0,
+   "y": 600.0,
+   "elevation": 25.5,
+   "demand_lps": 0.17
+  },
+  {
+   "id": "J27",
+   "x": 300.0,
+   "y": 600.0,
+   "elevation": 26.8,
+   "demand_lps": 0.36
+  },
+  {
+   "id": "J28",
+   "x": 450.0,
+   "y": 600.0,
+   "elevation": 27.6,
+   "demand_lps": 0.26
+  },
+  {
+   "id": "J29",
+   "x": 600.0,
+   "y": 600.0,
+   "elevation": 27.8,
+   "demand_lps": 0.29
+  },
+  {
+   "id": "J30",
+   "x": 750.0,
+   "y": 600.0,
+   "elevation": 29.9,
+   "demand_lps": 0.32
+  },
+  {
+   "id": "J31",
+   "x": 0.0,
+   "y": 750.0,
+   "elevation": 27.0,
+   "demand_lps": 0.53
+  },
+  {
+   "id": "J32",
+   "x": 150.0,
+   "y": 750.0,
+   "elevation": 28.8,
+   "demand_lps": 0.31
+  },
+  {
+   "id": "J33",
+   "x": 300.0,
+   "y": 750.0,
+   "elevation": 28.6,
+   "demand_lps": 0.47
+  },
+  {
+   "id": "J34",
+   "x": 450.0,
+   "y": 750.0,
+   "elevation": 29.2,
+   "demand_lps": 0.31
+  },
+  {
+   "id": "J35",
+   "x": 600.0,
+   "y": 750.0,
+   "elevation": 31.8,
+   "demand_lps": 0.52
+  },
+  {
+   "id": "J36",
+   "x": 750.0,
+   "y": 750.0,
+   "elevation": 31.5,
+   "demand_lps": 0.18
+  }
+ ],
+ "pipes": [
+  {
+   "id": "P0",
+   "start": "INLET",
+   "end": "J13",
+   "length": 200.0,
+   "diameter_mm": 200.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P1",
+   "start": "J1",
+   "end": "J2",
+   "length": 161.0,
+   "diameter_mm": 80.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P2",
+   "start": "J1",
+   "end": "J7",
+   "length": 158.0,
+   "diameter_mm": 100.0,
+   "roughness": 110.0
+  },
+  {
+   "id": "P3",
+   "start": "J2",
+   "end": "J3",
+   "length": 164.0,
+   "diameter_mm": 80.0,
+   "roughness": 110.0
+  },
+  {
+   "id": "P4",
+   "start": "J2",
+   "end": "J8",
+   "length": 164.0,
+   "diameter_mm": 100.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P5",
+   "start": "J3",
+   "end": "J4",
+   "length": 162.0,
+   "diameter_mm": 100.0,
+   "roughness": 110.0
+  },
+  {
+   "id": "P6",
+   "start": "J4",
+   "end": "J5",
+   "length": 157.0,
+   "diameter_mm": 100.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P7",
+   "start": "J4",
+   "end": "J10",
+   "length": 162.0,
+   "diameter_mm": 100.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P8",
+   "start": "J5",
+   "end": "J6",
+   "length": 161.0,
+   "diameter_mm": 100.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P9",
+   "start": "J5",
+   "end": "J11",
+   "length": 149.0,
+   "diameter_mm": 80.0,
+   "roughness": 110.0
+  },
+  {
+   "id": "P10",
+   "start": "J6",
+   "end": "J12",
+   "length": 154.0,
+   "diameter_mm": 100.0,
+   "roughness": 110.0
+  },
+  {
+   "id": "P11",
+   "start": "J7",
+   "end": "J8",
+   "length": 146.0,
+   "diameter_mm": 100.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P12",
+   "start": "J7",
+   "end": "J13",
+   "length": 157.0,
+   "diameter_mm": 100.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P13",
+   "start": "J8",
+   "end": "J9",
+   "length": 160.0,
+   "diameter_mm": 100.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P14",
+   "start": "J9",
+   "end": "J10",
+   "length": 160.0,
+   "diameter_mm": 80.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P15",
+   "start": "J9",
+   "end": "J15",
+   "length": 145.0,
+   "diameter_mm": 150.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P16",
+   "start": "J10",
+   "end": "J11",
+   "length": 163.0,
+   "diameter_mm": 80.0,
+   "roughness": 110.0
+  },
+  {
+   "id": "P17",
+   "start": "J10",
+   "end": "J16",
+   "length": 165.0,
+   "diameter_mm": 80.0,
+   "roughness": 110.0
+  },
+  {
+   "id": "P18",
+   "start": "J11",
+   "end": "J17",
+   "length": 154.0,
+   "diameter_mm": 100.0,
+   "roughness": 110.0
+  },
+  {
+   "id": "P19",
+   "start": "J12",
+   "end": "J18",
+   "length": 148.0,
+   "diameter_mm": 100.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P20",
+   "start": "J13",
+   "end": "J19",
+   "length": 151.0,
+   "diameter_mm": 80.0,
+   "roughness": 110.0
+  },
+  {
+   "id": "P21",
+   "start": "J14",
+   "end": "J15",
+   "length": 170.0,
+   "diameter_mm": 150.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P22",
+   "start": "J14",
+   "end": "J20",
+   "length": 167.0,
+   "diameter_mm": 100.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P23",
+   "start": "J15",
+   "end": "J16",
+   "length": 161.0,
+   "diameter_mm": 150.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P24",
+   "start": "J15",
+   "end": "J21",
+   "length": 151.0,
+   "diameter_mm": 150.0,
+   "roughness": 110.0
+  },
+  {
+   "id": "P25",
+   "start": "J16",
+   "end": "J22",
+   "length": 169.0,
+   "diameter_mm": 100.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P26",
+   "start": "J17",
+   "end": "J18",
+   "length": 153.0,
+   "diameter_mm": 150.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P27",
+   "start": "J17",
+   "end": "J23",
+   "length": 168.0,
+   "diameter_mm": 100.0,
+   "roughness": 110.0
+  },
+  {
+   "id": "P28",
+   "start": "J18",
+   "end": "J24",
+   "length": 165.0,
+   "diameter_mm": 100.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P29",
+   "start": "J19",
+   "end": "J20",
+   "length": 158.0,
+   "diameter_mm": 100.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P30",
+   "start": "J19",
+   "end": "J25",
+   "length": 157.0,
+   "diameter_mm": 100.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P31",
+   "start": "J20",
+   "end": "J21",
+   "length": 169.0,
+   "diameter_mm": 80.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P32",
+   "start": "J21",
+   "end": "J22",
+   "length": 167.0,
+   "diameter_mm": 100.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P33",
+   "start": "J21",
+   "end": "J27",
+   "length": 162.0,
+   "diameter_mm": 150.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P34",
+   "start": "J22",
+   "end": "J23",
+   "length": 144.0,
+   "diameter_mm": 100.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P35",
+   "start": "J22",
+   "end": "J28",
+   "length": 145.0,
+   "diameter_mm": 80.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P36",
+   "start": "J23",
+   "end": "J24",
+   "length": 150.0,
+   "diameter_mm": 100.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P37",
+   "start": "J24",
+   "end": "J30",
+   "length": 149.0,
+   "diameter_mm": 100.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P38",
+   "start": "J25",
+   "end": "J26",
+   "length": 167.0,
+   "diameter_mm": 80.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P39",
+   "start": "J26",
+   "end": "J27",
+   "length": 164.0,
+   "diameter_mm": 80.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P40",
+   "start": "J26",
+   "end": "J32",
+   "length": 154.0,
+   "diameter_mm": 80.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P41",
+   "start": "J27",
+   "end": "J28",
+   "length": 154.0,
+   "diameter_mm": 80.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P42",
+   "start": "J27",
+   "end": "J33",
+   "length": 170.0,
+   "diameter_mm": 150.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P43",
+   "start": "J28",
+   "end": "J29",
+   "length": 154.0,
+   "diameter_mm": 100.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P44",
+   "start": "J28",
+   "end": "J34",
+   "length": 144.0,
+   "diameter_mm": 100.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P45",
+   "start": "J29",
+   "end": "J30",
+   "length": 163.0,
+   "diameter_mm": 100.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P46",
+   "start": "J29",
+   "end": "J35",
+   "length": 162.0,
+   "diameter_mm": 80.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P47",
+   "start": "J30",
+   "end": "J36",
+   "length": 161.0,
+   "diameter_mm": 100.0,
+   "roughness": 130.0
+  },
+  {
+   "id": "P48",
+   "start": "J31",
+   "end": "J32",
+   "length": 155.0,
+   "diameter_mm": 100.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P49",
+   "start": "J32",
+   "end": "J33",
+   "length": 154.0,
+   "diameter_mm": 80.0,
+   "roughness": 120.0
+  },
+  {
+   "id": "P50",
+   "start": "J33",
+   "end": "J34",
+   "length": 157.0,
+   "diameter_mm": 80.0,
+   "roughness": 110.0
+  },
+  {
+   "id": "P51",
+   "start": "J35",
+   "end": "J36",
+   "length": 169.0,
+   "diameter_mm": 100.0,
+   "roughness": 130.0
+  }
+ ]
+}

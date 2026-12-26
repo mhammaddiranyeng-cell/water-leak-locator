@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 690" width="720" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Pipe map coloured by leak probability">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="50" y="32" font-size="18" font-weight="bold" fill="#1f2933">demo-district: where to look for the leak</text>
+<text x="50" y="53" font-size="13" fill="#52606d">Search zone: 16 of 52 pipes, 2533 m of 8274 m</text>
+<line x1="50.0" y1="410.0" x2="170.0" y2="410.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P0: 0.0%</title></line>
+<line x1="170.0" y1="510.0" x2="170.0" y2="410.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P12: 0.0%</title></line>
+<line x1="170.0" y1="610.0" x2="270.0" y2="610.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P1: 0.0%</title></line>
+<line x1="170.0" y1="610.0" x2="170.0" y2="510.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P2: 0.0%</title></line>
+<line x1="170.0" y1="510.0" x2="270.0" y2="510.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P11: 0.0%</title></line>
+<line x1="270.0" y1="610.0" x2="370.0" y2="610.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P3: 0.0%</title></line>
+<line x1="270.0" y1="610.0" x2="270.0" y2="510.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P4: 0.0%</title></line>
+<line x1="570.0" y1="110.0" x2="670.0" y2="110.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P51: 0.0%</title></line>
+<line x1="170.0" y1="410.0" x2="170.0" y2="310.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P20: 0.0%</title></line>
+<line x1="170.0" y1="210.0" x2="270.0" y2="210.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P38: 0.0%</title></line>
+<line x1="270.0" y1="210.0" x2="270.0" y2="110.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P40: 0.0%</title></line>
+<line x1="170.0" y1="110.0" x2="270.0" y2="110.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P48: 0.0%</title></line>
+<line x1="170.0" y1="310.0" x2="170.0" y2="210.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P30: 0.0%</title></line>
+<line x1="670.0" y1="210.0" x2="670.0" y2="110.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P47: 0.0%</title></line>
+<line x1="570.0" y1="210.0" x2="670.0" y2="210.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P45: 0.0%</title></line>
+<line x1="670.0" y1="610.0" x2="670.0" y2="510.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P10: 0.0%</title></line>
+<line x1="570.0" y1="610.0" x2="670.0" y2="610.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P8: 0.0%</title></line>
+<line x1="370.0" y1="610.0" x2="470.0" y2="610.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P5: 0.0%</title></line>
+<line x1="570.0" y1="210.0" x2="570.0" y2="110.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P46: 0.0%</title></line>
+<line x1="170.0" y1="310.0" x2="270.0" y2="310.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P29: 0.0%</title></line>
+<line x1="470.0" y1="610.0" x2="570.0" y2="610.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P6: 0.0%</title></line>
+<line x1="670.0" y1="310.0" x2="670.0" y2="210.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P37: 0.0%</title></line>
+<line x1="670.0" y1="510.0" x2="670.0" y2="410.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P19: 0.1%</title></line>
+<line x1="270.0" y1="110.0" x2="370.0" y2="110.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P49: 0.1%</title></line>
+<line x1="470.0" y1="210.0" x2="570.0" y2="210.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P43: 0.3%</title></line>
+<line x1="570.0" y1="610.0" x2="570.0" y2="510.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P9: 0.3%</title></line>
+<line x1="570.0" y1="410.0" x2="670.0" y2="410.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P26: 0.5%</title></line>
+<line x1="670.0" y1="410.0" x2="670.0" y2="310.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P28: 0.5%</title></line>
+<line x1="270.0" y1="210.0" x2="370.0" y2="210.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P39: 0.6%</title></line>
+<line x1="270.0" y1="510.0" x2="370.0" y2="510.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P13: 0.6%</title></line>
+<line x1="570.0" y1="510.0" x2="570.0" y2="410.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P18: 0.6%</title></line>
+<line x1="470.0" y1="610.0" x2="470.0" y2="510.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P7: 0.7%</title></line>
+<line x1="570.0" y1="310.0" x2="670.0" y2="310.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P36: 0.9%</title></line>
+<line x1="570.0" y1="410.0" x2="570.0" y2="310.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P27: 1.3%</title></line>
+<line x1="270.0" y1="410.0" x2="270.0" y2="310.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P22: 1.3%</title></line>
+<line x1="470.0" y1="510.0" x2="570.0" y2="510.0" stroke="#c9d3dc" stroke-width="4" stroke-linecap="round"><title>P16: 1.5%</title></line>
+<line x1="370.0" y1="210.0" x2="370.0" y2="110.0" stroke="#f6c9a8" stroke-width="8" stroke-linecap="round"><title>P42: 2.4%</title></line>
+<line x1="270.0" y1="310.0" x2="370.0" y2="310.0" stroke="#f6c9a8" stroke-width="8" stroke-linecap="round"><title>P31: 2.6%</title></line>
+<line x1="470.0" y1="210.0" x2="470.0" y2="110.0" stroke="#ee9a63" stroke-width="8" stroke-linecap="round"><title>P44: 3.1%</title></line>
+<line x1="370.0" y1="510.0" x2="370.0" y2="410.0" stroke="#ee9a63" stroke-width="8" stroke-linecap="round"><title>P15: 3.8%</title></line>
+<line x1="270.0" y1="410.0" x2="370.0" y2="410.0" stroke="#ee9a63" stroke-width="8" stroke-linecap="round"><title>P21: 3.8%</title></line>
+<line x1="370.0" y1="110.0" x2="470.0" y2="110.0" stroke="#ee9a63" stroke-width="8" stroke-linecap="round"><title>P50: 4.2%</title></line>
+<line x1="370.0" y1="510.0" x2="470.0" y2="510.0" stroke="#ee9a63" stroke-width="8" stroke-linecap="round"><title>P14: 4.7%</title></line>
+<line x1="370.0" y1="210.0" x2="470.0" y2="210.0" stroke="#ee9a63" stroke-width="8" stroke-linecap="round"><title>P41: 4.8%</title></line>
+<line x1="370.0" y1="310.0" x2="370.0" y2="210.0" stroke="#ee9a63" stroke-width="8" stroke-linecap="round"><title>P33: 5.4%</title></line>
+<line x1="370.0" y1="410.0" x2="370.0" y2="310.0" stroke="#ee9a63" stroke-width="8" stroke-linecap="round"><title>P24: 5.5%</title></line>
+<line x1="470.0" y1="310.0" x2="570.0" y2="310.0" stroke="#d9652b" stroke-width="8" stroke-linecap="round"><title>P34: 6.1%</title></line>
+<line x1="370.0" y1="410.0" x2="470.0" y2="410.0" stroke="#d9652b" stroke-width="8" stroke-linecap="round"><title>P23: 6.4%</title></line>
+<line x1="470.0" y1="310.0" x2="470.0" y2="210.0" stroke="#d9652b" stroke-width="8" stroke-linecap="round"><title>P35: 6.9%</title></line>
+<line x1="470.0" y1="510.0" x2="470.0" y2="410.0" stroke="#d9652b" stroke-width="8" stroke-linecap="round"><title>P17: 7.0%</title></line>
+<line x1="370.0" y1="310.0" x2="470.0" y2="310.0" stroke="#a63a0a" stroke-width="8" stroke-linecap="round"><title>P32: 11.9%</title></line>
+<line x1="470.0" y1="410.0" x2="470.0" y2="310.0" stroke="#a63a0a" stroke-width="8" stroke-linecap="round"><title>P25: 12.0%</title></line>
+<circle cx="170.0" cy="610.0" r="3" fill="#7b8794"/>
+<circle cx="270.0" cy="610.0" r="8" fill="#1c5d99" stroke="#fff" stroke-width="2"/><text x="281.0" y="601.0" font-size="12" fill="#1c5d99">J2</text>
+<circle cx="370.0" cy="610.0" r="8" fill="#1c5d99" stroke="#fff" stroke-width="2"/><text x="381.0" y="601.0" font-size="12" fill="#1c5d99">J3</text>
+<circle cx="470.0" cy="610.0" r="3" fill="#7b8794"/>
+<circle cx="570.0" cy="610.0" r="3" fill="#7b8794"/>
+<circle cx="670.0" cy="610.0" r="8" fill="#1c5d99" stroke="#fff" stroke-width="2"/><text x="681.0" y="601.0" font-size="12" fill="#1c5d99">J6</text>
+<circle cx="170.0" cy="510.0" r="3" fill="#7b8794"/>
+<circle cx="270.0" cy="510.0" r="3" fill="#7b8794"/>
+<circle cx="370.0" cy="510.0" r="3" fill="#7b8794"/>
+<circle cx="470.0" cy="510.0" r="3" fill="#7b8794"/>
+<circle cx="570.0" cy="510.0" r="3" fill="#7b8794"/>
+<circle cx="670.0" cy="510.0" r="3" fill="#7b8794"/>
+<circle cx="170.0" cy="410.0" r="3" fill="#7b8794"/>
+<circle cx="270.0" cy="410.0" r="3" fill="#7b8794"/>
+<circle cx="370.0" cy="410.0" r="3" fill="#7b8794"/>
+<circle cx="470.0" cy="410.0" r="3" fill="#7b8794"/>
+<circle cx="570.0" cy="410.0" r="3" fill="#7b8794"/>
+<circle cx="670.0" cy="410.0" r="3" fill="#7b8794"/>
+<circle cx="170.0" cy="310.0" r="3" fill="#7b8794"/>
+<circle cx="270.0" cy="310.0" r="3" fill="#7b8794"/>
+<circle cx="370.0" cy="310.0" r="3" fill="#7b8794"/>
+<circle cx="470.0" cy="310.0" r="3" fill="#7b8794"/>
+<circle cx="570.0" cy="310.0" r="3" fill="#7b8794"/>
+<circle cx="670.0" cy="310.0" r="3" fill="#7b8794"/>
+<circle cx="170.0" cy="210.0" r="8" fill="#1c5d99" stroke="#fff" stroke-width="2"/><text x="181.0" y="201.0" font-size="12" fill="#1c5d99">J25</text>
+<circle cx="270.0" cy="210.0" r="3" fill="#7b8794"/>
+<circle cx="370.0" cy="210.0" r="3" fill="#7b8794"/>
+<circle cx="470.0" cy="210.0" r="3" fill="#7b8794"/>
+<circle cx="570.0" cy="210.0" r="3" fill="#7b8794"/>
+<circle cx="670.0" cy="210.0" r="3" fill="#7b8794"/>
+<circle cx="170.0" cy="110.0" r="8" fill="#1c5d99" stroke="#fff" stroke-width="2"/><text x="181.0" y="101.0" font-size="12" fill="#1c5d99">J31</text>
+<circle cx="270.0" cy="110.0" r="3" fill="#7b8794"/>
+<circle cx="370.0" cy="110.0" r="3" fill="#7b8794"/>
+<circle cx="470.0" cy="110.0" r="3" fill="#7b8794"/>
+<circle cx="570.0" cy="110.0" r="8" fill="#1c5d99" stroke="#fff" stroke-width="2"/><text x="581.0" y="101.0" font-size="12" fill="#1c5d99">J35</text>
+<circle cx="670.0" cy="110.0" r="3" fill="#7b8794"/>
+<rect x="42.0" y="402.0" width="16" height="16" fill="#1f2933"/><text x="42.0" y="396.0" font-size="12" fill="#1f2933">inlet</text>
+<path d="M399.0 304.0l12 12m0 -12l-12 12" stroke="#fff" stroke-width="7"/><path d="M399.0 304.0l12 12m0 -12l-12 12" stroke="#111" stroke-width="3"/>
+<rect x="50.0" y="658.0" width="22" height="8" fill="#d9652b"/>
+<text x="78.0" y="666.0" font-size="12" fill="#52606d">search zone (darker = more likely)</text>
+<circle cx="325.4" cy="662.0" r="7" fill="#1c5d99"/>
+<text x="342.4" y="666.0" font-size="12" fill="#52606d">pressure logger</text>
+<path d="M453.4 656.0l12 12m0 -12l-12 12" stroke="#111" stroke-width="3"/>
+<text x="481.4" y="666.0" font-size="12" fill="#52606d">true leak (simulation only)</text>
+</svg>
